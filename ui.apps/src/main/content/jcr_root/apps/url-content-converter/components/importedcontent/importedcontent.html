@@ -1,0 +1,10 @@
+<!--/* Imported Content Component - shows source metadata */-->
+<sly data-sly-use.page="com.day.cq.wcm.api.Page">
+    <div class="cmp-imported-content" data-sly-test="${properties.sourceUrl}">
+        <div class="cmp-imported-content__meta">
+            <p class="cmp-imported-content__source">
+                Imported from: <a href="${properties.sourceUrl}" target="_blank" rel="noopener">${properties.sourceUrl}</a>
+            </p>
+        </div>
+    </div>
+</sly>

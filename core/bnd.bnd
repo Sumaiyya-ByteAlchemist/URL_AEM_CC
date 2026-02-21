@@ -1,0 +1,16 @@
+Bundle-Category: url-content-converter
+
+Import-Package: \
+    javax.annotation;version=0.0.0, \
+    *
+
+-plugin org.apache.sling.bnd.models.ModelsScannerPlugin
+
+Sling-Model-Packages: com.aemcc.core.models
+
+Export-Package: \
+    com.aemcc.core.models, \
+    com.aemcc.core.services
+
+-includeresource: \
+    META-INF/=target/classes/META-INF/

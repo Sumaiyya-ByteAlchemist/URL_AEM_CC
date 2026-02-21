@@ -1,0 +1,6 @@
+{
+    "json.maximumresults:Integer": 100,
+    "enable.html:Boolean": true,
+    "enable.txt:Boolean": true,
+    "enable.xml:Boolean": false
+}

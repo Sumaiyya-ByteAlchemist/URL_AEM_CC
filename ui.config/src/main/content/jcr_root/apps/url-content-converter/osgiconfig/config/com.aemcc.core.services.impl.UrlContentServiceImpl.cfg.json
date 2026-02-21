@@ -1,0 +1,6 @@
+{
+    "connectionTimeout:Integer": 10000,
+    "userAgent": "Mozilla/5.0 (compatible; AEM-Content-Converter/1.0)",
+    "maxBodySize:Integer": 5242880,
+    "followRedirects:Boolean": true
+}
