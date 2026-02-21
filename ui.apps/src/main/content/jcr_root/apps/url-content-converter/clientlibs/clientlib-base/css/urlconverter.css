@@ -1,0 +1,138 @@
+/* URL Content Converter Component Styles */
+
+.cmp-url-converter {
+    max-width: 720px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    font-family: "Adobe Clean", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.cmp-url-converter__title {
+    margin: 0 0 1.5rem 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #2c2c2c;
+    border-bottom: 2px solid #1473e6;
+    padding-bottom: 0.75rem;
+}
+
+.cmp-url-converter__form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.cmp-url-converter__field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.375rem;
+}
+
+.cmp-url-converter__label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #4b4b4b;
+}
+
+.cmp-url-converter__input {
+    padding: 0.625rem 0.875rem;
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    font-size: 0.9375rem;
+    color: #2c2c2c;
+    transition: border-color 0.2s ease;
+}
+
+.cmp-url-converter__input:focus {
+    outline: none;
+    border-color: #1473e6;
+    box-shadow: 0 0 0 2px rgba(20, 115, 230, 0.2);
+}
+
+.cmp-url-converter__button {
+    padding: 0.75rem 1.5rem;
+    background: #1473e6;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    margin-top: 0.5rem;
+}
+
+.cmp-url-converter__button:hover {
+    background: #0d66d0;
+}
+
+.cmp-url-converter__button:disabled {
+    background: #b0b0b0;
+    cursor: not-allowed;
+}
+
+.cmp-url-converter__result {
+    margin-top: 1.5rem;
+    padding: 1rem 1.25rem;
+    border-radius: 4px;
+    font-size: 0.9375rem;
+    line-height: 1.6;
+}
+
+.cmp-url-converter__result--success {
+    background: #e6f4ea;
+    border: 1px solid #34a853;
+    color: #1e7e34;
+}
+
+.cmp-url-converter__result--error {
+    background: #fce8e6;
+    border: 1px solid #ea4335;
+    color: #c5221f;
+}
+
+.cmp-url-converter__loading {
+    margin-top: 1rem;
+    padding: 1rem;
+    text-align: center;
+    color: #5f6368;
+    font-style: italic;
+}
+
+.cmp-url-converter__edit-link {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: #1473e6;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.cmp-url-converter__edit-link:hover {
+    background: #0d66d0;
+}
+
+/* Imported Content Metadata */
+.cmp-imported-content {
+    margin: 1rem 0;
+    padding: 0.75rem 1rem;
+    background: #f0f7ff;
+    border-left: 3px solid #1473e6;
+    font-size: 0.875rem;
+    color: #5f6368;
+}
+
+.cmp-imported-content__source a {
+    color: #1473e6;
+    text-decoration: none;
+}
+
+.cmp-imported-content__source a:hover {
+    text-decoration: underline;
+}

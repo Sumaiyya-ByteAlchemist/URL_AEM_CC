@@ -1,0 +1,8 @@
+{
+    "scripts": [
+        "create path (sling:OrderedFolder) /content/url-content-converter",
+        "create path (sling:OrderedFolder) /content/url-content-converter/us",
+        "create path (sling:OrderedFolder) /content/url-content-converter/us/en",
+        "create path (sling:Folder) /content/dam/url-content-converter"
+    ]
+}

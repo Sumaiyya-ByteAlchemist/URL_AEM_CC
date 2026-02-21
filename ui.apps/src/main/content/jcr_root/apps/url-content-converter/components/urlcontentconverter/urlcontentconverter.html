@@ -1,0 +1,60 @@
+<!--/* URL Content Converter Component */-->
+<sly data-sly-use.model="com.aemcc.core.models.UrlConverterModel">
+    <div class="cmp-url-converter"
+         data-cmp-is="urlConverter"
+         data-servlet-path="${model.servletPath}">
+
+        <h2 class="cmp-url-converter__title">URL to AEM Content Converter</h2>
+
+        <form class="cmp-url-converter__form" data-cmp-hook-urlconverter="form">
+            <div class="cmp-url-converter__field">
+                <label class="cmp-url-converter__label" for="sourceUrl">Source URL</label>
+                <input class="cmp-url-converter__input"
+                       type="url"
+                       id="sourceUrl"
+                       name="url"
+                       placeholder="https://example.com/page-to-convert"
+                       value="${model.sourceUrl}"
+                       required="required"
+                       data-cmp-hook-urlconverter="urlInput"/>
+            </div>
+
+            <div class="cmp-url-converter__field">
+                <label class="cmp-url-converter__label" for="targetPath">Target Path</label>
+                <input class="cmp-url-converter__input"
+                       type="text"
+                       id="targetPath"
+                       name="parentPath"
+                       placeholder="/content/url-content-converter/us/en"
+                       value="${model.targetPath}"
+                       required="required"
+                       data-cmp-hook-urlconverter="pathInput"/>
+            </div>
+
+            <div class="cmp-url-converter__field">
+                <label class="cmp-url-converter__label" for="pageName">Page Name</label>
+                <input class="cmp-url-converter__input"
+                       type="text"
+                       id="pageName"
+                       name="pageName"
+                       placeholder="my-imported-page"
+                       value="${model.pageName}"
+                       required="required"
+                       data-cmp-hook-urlconverter="nameInput"/>
+            </div>
+
+            <button class="cmp-url-converter__button" type="submit"
+                    data-cmp-hook-urlconverter="submitBtn">
+                Convert URL to AEM Content
+            </button>
+        </form>
+
+        <div class="cmp-url-converter__result" data-cmp-hook-urlconverter="result" style="display:none;">
+            <div class="cmp-url-converter__result-content" data-cmp-hook-urlconverter="resultContent"></div>
+        </div>
+
+        <div class="cmp-url-converter__loading" data-cmp-hook-urlconverter="loading" style="display:none;">
+            <p>Converting content, please wait...</p>
+        </div>
+    </div>
+</sly>
